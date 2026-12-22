@@ -107,3 +107,7 @@ render-service/.owner-bound-parent-*/
 
 # Local forced-child eval results
 eval/orchestration/results-child-failure/
+
+# custom
+custom_scripts/PDFsplit/out/*
+custom_scripts/PDFsplit/in/*
